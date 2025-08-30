@@ -7,7 +7,7 @@
 <style>
   body {
     font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    background: #FFFFFF;
     margin: 0;
     padding: 0;
     display: flex;
@@ -16,9 +16,9 @@
     height: 100vh;
   }
   .container {
-    background: #fff;
+    background: #FFFFFF;
     border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
     width: 90%;
     max-width: 500px;
     padding: 30px;
@@ -27,11 +27,11 @@
   }
   h1 {
     margin-bottom: 20px;
-    color: #2c3e50;
+    color: #161D23; /* EY Off Black */
   }
   .progress-bar {
     height: 8px;
-    background: #e0e0e0;
+    background: #CCCCCC; /* EY Gray */
     border-radius: 4px;
     margin-bottom: 20px;
     overflow: hidden;
@@ -39,17 +39,18 @@
   .progress {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, #74ebd5, #4facfe);
+    background: #FFE600; /* EY Yellow */
     transition: width 0.4s ease;
   }
   .question {
     display: none;
     font-size: 1.1em;
     margin-bottom: 20px;
+    color: #161D23;
   }
   button {
-    background: #4facfe;
-    color: #fff;
+    background: #FFE600; /* EY Yellow */
+    color: #161D23; /* Off Black for contrast */
     border: none;
     border-radius: 6px;
     padding: 12px 20px;
@@ -59,13 +60,13 @@
     transition: background 0.3s ease;
   }
   button:hover {
-    background: #3b8edc;
+    background: #FFD500; /* Slightly darker yellow */
   }
   .result {
     display: none;
     font-size: 1.3em;
     font-weight: bold;
-    color: #2c3e50;
+    color: #161D23;
     margin-top: 20px;
   }
   @keyframes fadeIn {
@@ -133,3 +134,4 @@
 </script>
 </body>
 </html>
+
